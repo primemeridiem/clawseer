@@ -1,0 +1,8 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+packages/server/public/
+packages/ui/node_modules/.vite/
+dist/
+.DS_Store

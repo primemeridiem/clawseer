@@ -1,0 +1,13 @@
+{
+  "name": "clawseer",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev:server": "cd packages/server && bun run src/index.ts",
+    "dev:ui": "cd packages/ui && bun run dev",
+    "build:ui": "cd packages/ui && bun run build",
+    "build": "bun run build:ui",
+    "mock": "bun run scripts/mock.ts"
+  }
+}
